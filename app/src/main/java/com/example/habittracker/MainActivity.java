@@ -1,0 +1,27 @@
+
+package com.example.habittracker;
+
+import android.app.Activity;
+import android.os.Bundle;
+import android.widget.Button;
+import android.widget.Toast;
+
+public class MainActivity extends Activity {
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        setContentView(R.layout.activity_main);
+
+        Button addButton = findViewById(R.id.addButton);
+
+        addButton.setOnClickListener(v -> {
+            Toast.makeText(
+                this,
+                "افزودن عادت در مرحله بعد فعال می‌شود",
+                Toast.LENGTH_SHORT
+            ).show();
+        });
+    }
+}
